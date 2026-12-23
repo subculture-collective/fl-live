@@ -6,7 +6,7 @@
   ],
   "scope": "Audio input monitoring through the output and choosing the audio and MIDI input nodes in the app",
   "environment": {
-    "machine": "Kvant, pinned CI image (Qt 6.12, PipeWire 1.6.9), docker --network none, QT_QPA_PLATFORM=offscreen",
+    "machine": "build host, pinned CI image (Qt 6.12, PipeWire 1.6.9), docker --network none, QT_QPA_PLATFORM=offscreen",
     "graph": "owned private PipeWire server, software driver only, no session manager",
     "rate": 48000,
     "quantum": 256

@@ -1,7 +1,7 @@
 {
   "verified_at": "2026-10-30T18:31:13.143802+00:00",
   "base": "673ec95be81125b34a88f2798f324c527f6533b7",
-  "host": "kvant",
+  "host": "build host",
   "issue": "https://git.subcult.tv/subculture-collective/fl-live/issues/26",
   "scope": "Qt-free metadata identities and validated in-memory snapshots; partial issue coverage",
   "gates": {

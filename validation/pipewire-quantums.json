@@ -1,7 +1,7 @@
 {
   "verified_at": "2026-10-30T11:55:30.041564+00:00",
   "base": "f69b987f8eee3ffd06696787be8680157cfbe9e3",
-  "host": "kvant",
+  "host": "build host",
   "issue": "https://git.subcult.tv/subculture-collective/fl-live/issues/23",
   "scope": "Fixed private software-server quantum cases and configured-rate mismatch; partial issue coverage",
   "checks": [

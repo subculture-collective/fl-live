@@ -5,7 +5,7 @@
     61
   ],
   "scope": "Durable project/metadata saves and fault-injected or interrupted save qualification",
-  "environment": "Kvant, pinned CI image (Qt 6.12.0, glibc via archlinux 2026-10-20 snapshot), overlay filesystem in docker --network none",
+  "environment": "build host, pinned CI image (Qt 6.12.0, glibc via archlinux 2026-10-20 snapshot), overlay filesystem in docker --network none",
   "gates": {
     "desktop": {
       "passed": 16,

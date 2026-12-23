@@ -1,7 +1,7 @@
 {
   "utc": "2026-10-26T22:25:10.653903+00:00",
   "engine_validation": "engine-foundation.json",
-  "engine_validation_sha256": "95719518836f05339eb943dce3e7865237f1eda34ff40d7fe4dfded48e504e83",
+  "engine_validation_sha256": "a22787b8d08beb663a9012716074909a125f40e2d4050f6f04e3760d3991b543",
   "changes_since_engine_validation": [
     "README.md",
     "docs/STATUS.md"

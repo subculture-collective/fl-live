@@ -5,7 +5,7 @@
     85
   ],
   "scope": "Byte-reproducible Linux archive from packaging/reproducible_archive.py",
-  "environment": "Kvant, pinned CI image (CMake 4.4.4, Qt 6.12, PipeWire 1.6.9), docker --network none, build directory /tmp/repro, SOURCE_DATE_EPOCH=1778112000",
+  "environment": "build host, pinned CI image (CMake 4.4.4, Qt 6.12, PipeWire 1.6.9), docker --network none, build directory /tmp/repro, SOURCE_DATE_EPOCH=1778112000",
   "method": "Two clean builds (rm -rf, configure with the desktop preset, build), each archived with the script",
   "result": {
     "sha256_build_1": "6e84e07717ae6f7bb7ae31a465ef0621237df407427016927d8796a156b67e52",

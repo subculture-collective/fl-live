@@ -7,7 +7,7 @@
     47
   ],
   "scope": "Audio recording in the desktop: arming, takes in the project's recordings folder, recorded clips with Undo/Redo and save/reopen, through preview and through the live PipeWire input stream on a private graph",
-  "environment": "Kvant, pinned CI image (Qt 6.12, PipeWire 1.6.9), docker --network none, QT_QPA_PLATFORM=offscreen, owned private PipeWire server at quantum 256, no devices or session manager",
+  "environment": "build host, pinned CI image (Qt 6.12, PipeWire 1.6.9), docker --network none, QT_QPA_PLATFORM=offscreen, owned private PipeWire server at quantum 256, no devices or session manager",
   "gates": {
     "desktop": {
       "passed": 27,

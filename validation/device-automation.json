@@ -5,7 +5,7 @@
     77
   ],
   "scope": "Automation lanes for device parameters, their compilation, persistence and integration with device edits and Undo",
-  "environment": "Kvant, pinned CI image, docker --network none, Qt offscreen platform",
+  "environment": "build host, pinned CI image, docker --network none, Qt offscreen platform",
   "verified_behaviors": [
     "Engine: a device-gain lane replaces device_gain sample for sample with the level lane; a transpose lane is read at note-on and rounded (11.6 -> 12 turns A4 into A5) with unchanged on/off frames; a note pushed past 127 is silent; identical across block sizes; out-of-range lanes are refused",
     "Content: gain lanes compile to factor lanes scaled by the other gain devices; the automated transpose leaves the static note compile; device-automation-v1 round trips; refusals for an unknown device, a second automated gain, non-integer or out-of-range transpose, out-of-range gain, +25 dB against other gains, a device ID on a level lane, and device lanes without the feature",

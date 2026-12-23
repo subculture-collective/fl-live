@@ -7,7 +7,7 @@
     52
   ],
   "scope": "Epic #12 user journey through the production QML: automation and edits while playing, Undo, Silence now, Save/reopen and export",
-  "environment": "Kvant, pinned CI image, docker --network none, Qt offscreen platform, silent preview clock",
+  "environment": "build host, pinned CI image, docker --network none, Qt offscreen platform, silent preview clock",
   "gates": {
     "desktop": {
       "passed": 24,

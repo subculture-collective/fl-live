@@ -5,7 +5,7 @@
     48
   ],
   "scope": "Recovery of takes interrupted by a process crash: core recoverTake() and the desktop's journal, interrupted-take listing and Recover takes",
-  "environment": "Kvant, pinned CI image (Qt 6.12, PipeWire 1.6.9, libsndfile 1.2.2), docker --network none, QT_QPA_PLATFORM=offscreen",
+  "environment": "build host, pinned CI image (Qt 6.12, PipeWire 1.6.9, libsndfile 1.2.2), docker --network none, QT_QPA_PLATFORM=offscreen",
   "gates": {
     "ci/verify.sh": {
       "desktop": "27/27",

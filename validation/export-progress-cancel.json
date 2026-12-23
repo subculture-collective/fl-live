@@ -5,7 +5,7 @@
     63
   ],
   "scope": "Background export with progress, actual-UI cancellation, partial-file cleanup and no-replace publishing",
-  "environment": "Kvant, pinned CI image (Qt 6.12.0), docker --network none",
+  "environment": "build host, pinned CI image (Qt 6.12.0), docker --network none",
   "gates": {
     "desktop": {
       "passed": 18,

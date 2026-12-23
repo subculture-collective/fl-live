@@ -5,7 +5,7 @@
     46
   ],
   "scope": "Finishing desktop takes when the PipeWire server/output or the recording input is lost mid-take, and placing held takes after Retry audio",
-  "environment": "Kvant, pinned CI image (Qt 6.12, PipeWire 1.6.9), docker --network none, owned private PipeWire server at quantum 256 restarted in place, no devices or session manager",
+  "environment": "build host, pinned CI image (Qt 6.12, PipeWire 1.6.9), docker --network none, owned private PipeWire server at quantum 256 restarted in place, no devices or session manager",
   "gates": {
     "ci/verify.sh": {
       "desktop": "29/29",

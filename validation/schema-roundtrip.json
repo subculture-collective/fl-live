@@ -6,7 +6,7 @@
     86
   ],
   "scope": "Version 4 round trips with every saved feature, retained template fixtures, safe refusal of unknown features, and a notes-and-devices example",
-  "environment": "Kvant, pinned CI image, docker --network none",
+  "environment": "build host, pinned CI image, docker --network none",
   "gates": {
     "desktop": {
       "passed": 24,

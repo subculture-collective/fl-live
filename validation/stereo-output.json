@@ -5,7 +5,7 @@
     32
   ],
   "scope": "Stereo engine mix with balance-law pan, explicit mono downmix and mono or FL/FR PipeWire output",
-  "environment": "Kvant, pinned CI image (archlinux base-devel digest 2acfa268, package snapshot 2026-10-20; Qt 6.12.0, PipeWire 1.6.9, libsndfile 1.2.2), docker --network none",
+  "environment": "build host, pinned CI image (archlinux base-devel digest 2acfa268, package snapshot 2026-10-20; Qt 6.12.0, PipeWire 1.6.9, libsndfile 1.2.2), docker --network none",
   "gates": {
     "desktop": {
       "passed": 17,

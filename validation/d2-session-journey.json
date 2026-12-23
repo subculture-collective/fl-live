@@ -7,7 +7,7 @@
     13
   ],
   "scope": "D2 general Session journey through actual offscreen QML input: build, mix, arrange, launch, save, close, reopen, export, independent decode",
-  "environment": "Kvant, pinned CI image (Qt 6.12.0, offscreen platform, software Quick backend), docker --network none",
+  "environment": "build host, pinned CI image (Qt 6.12.0, offscreen platform, software Quick backend), docker --network none",
   "gates": {
     "desktop": {
       "passed": 19,

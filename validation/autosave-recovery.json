@@ -5,7 +5,7 @@
     59
   ],
   "scope": "Autosave snapshots outside the project file and startup recovery selection",
-  "environment": "Kvant, pinned CI image (Qt 6.12.0), docker --network none",
+  "environment": "build host, pinned CI image (Qt 6.12.0), docker --network none",
   "gates": {
     "desktop": {
       "passed": 20,
