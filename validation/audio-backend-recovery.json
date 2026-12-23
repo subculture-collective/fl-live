@@ -4,7 +4,7 @@
   "base": "9a73837bdf890ce7379abdb9a2544848a00740cf",
   "scope": "Local software recovery slice; issue remains open for physical target reconnection qualification",
   "environment": {
-    "host": "kvant",
+    "host": "build host",
     "system": "Linux-7.2.8-9-omarchy-x86_64-with-glibc2.44",
     "qt": "6.12.0",
     "pipewire": "1.6.9",

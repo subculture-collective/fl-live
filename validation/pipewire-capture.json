@@ -6,7 +6,7 @@
     44
   ],
   "scope": "PipeWire audio input stream feeding a CaptureTake, checked against an independent reference on a private graph",
-  "environment": "Kvant, pinned CI image (PipeWire 1.6.9), docker --network none, owned private PipeWire server at quantum 256, no devices or session manager",
+  "environment": "build host, pinned CI image (PipeWire 1.6.9), docker --network none, owned private PipeWire server at quantum 256, no devices or session manager",
   "gates": {
     "desktop": {
       "passed": 26,

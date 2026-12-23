@@ -5,7 +5,7 @@
     49
   ],
   "scope": "Recording under route change, disk overflow, panic and clip deletion, through the real desktop Session",
-  "environment": "Kvant, pinned CI image (Qt 6.12, PipeWire 1.6.9), docker --network none, QT_QPA_PLATFORM=offscreen, LD_PRELOAD fault injector, owned private PipeWire server at quantum 256",
+  "environment": "build host, pinned CI image (Qt 6.12, PipeWire 1.6.9), docker --network none, QT_QPA_PLATFORM=offscreen, LD_PRELOAD fault injector, owned private PipeWire server at quantum 256",
   "gates": {
     "ci/verify.sh": {
       "desktop": "33/33",

@@ -5,7 +5,7 @@
     41
   ],
   "scope": "Dense piano-roll workload: drawing, edit and input latency before and after a single painted note view",
-  "environment": "Kvant: AMD Ryzen 9 9900X 12-core (24 threads), host load average 21-24 from unrelated jobs; pinned CI image, docker --network none; Qt 6.12 offscreen platform, software scene graph (graphics API 1), window 1060x1000, device pixel ratio 1, grid 980x132 px",
+  "environment": "build host: AMD Ryzen 9 9900X 12-core (24 threads), host load average 21-24 from unrelated jobs; pinned CI image, docker --network none; Qt 6.12 offscreen platform, software scene graph (graphics API 1), window 1060x1000, device pixel ratio 1, grid 980x132 px",
   "workload": "1024 notes over 16 bars (6144 ticks): note k starts at 6k, lasts 90 ticks (clipped at 16 bars), pitch 48 + 7k mod 24, velocity 40 + k mod 60; at most 15 sounding at once",
   "gates": {
     "desktop": {

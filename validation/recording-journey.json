@@ -5,7 +5,7 @@
     50
   ],
   "scope": "Audio and MIDI record, edit, save, reopen and play journey through the production QML, with links to the recording receipts",
-  "environment": "Kvant, pinned CI image (Qt 6.12), docker --network none, QT_QPA_PLATFORM=offscreen, synthetic QTest pointer and keyboard input, silent preview audio, previewMidi() standing in for a MIDI device",
+  "environment": "build host, pinned CI image (Qt 6.12), docker --network none, QT_QPA_PLATFORM=offscreen, synthetic QTest pointer and keyboard input, silent preview audio, previewMidi() standing in for a MIDI device",
   "journey": [
     "Save through the project field and Save button",
     "Click Arm on the audio and MIDI tracks",

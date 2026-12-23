@@ -5,7 +5,7 @@
     55
   ],
   "scope": "Control-queue saturation, replacement offers and panic delivery under playback edit bursts",
-  "environment": "Kvant, pinned CI image, docker --network none; host load not controlled",
+  "environment": "build host, pinned CI image, docker --network none; host load not controlled",
   "gates": {
     "desktop": {
       "passed": 23,
@@ -43,7 +43,7 @@
     "Mutation caught: gating panic behind a held replacement fails the held-replacement check"
   ],
   "measured": {
-    "note": "Host measurements on Kvant, not a deadline qualification",
+    "note": "Host measurements on the build host, not a deadline qualification",
     "release_max_block_us": 16.14,
     "release_worst_replacement_us": 20.72,
     "engine_only_debug_max_block_us": 47.8,

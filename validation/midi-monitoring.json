@@ -6,7 +6,7 @@
   ],
   "scope": "MIDI input monitoring: live notes from fl-live-midi-input played on the armed MIDI track's synth",
   "environment": {
-    "machine": "Kvant, pinned CI image (Qt 6.12, PipeWire 1.6.9), docker --network none, QT_QPA_PLATFORM=offscreen",
+    "machine": "build host, pinned CI image (Qt 6.12, PipeWire 1.6.9), docker --network none, QT_QPA_PLATFORM=offscreen",
     "graph": "owned private PipeWire server, software driver, no session manager",
     "rate": 48000,
     "quantum": 256,

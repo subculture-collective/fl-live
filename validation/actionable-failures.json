@@ -5,7 +5,7 @@
     82
   ],
   "scope": "Failure messages name the resource and action; document, history and media are preserved",
-  "environment": "Kvant, pinned CI image, docker --network none",
+  "environment": "build host, pinned CI image, docker --network none",
   "gates": {
     "desktop": {
       "passed": 24,

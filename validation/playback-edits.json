@@ -5,7 +5,7 @@
     54
   ],
   "scope": "Desktop playback edits and Undo while running through plan replacement; unsupported operations refused visibly",
-  "environment": "Kvant, pinned CI image, docker --network none",
+  "environment": "build host, pinned CI image, docker --network none",
   "gates": {
     "desktop": {
       "passed": 22,

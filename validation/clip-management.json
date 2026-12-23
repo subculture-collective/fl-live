@@ -5,7 +5,7 @@
     27
   ],
   "scope": "Clip create, duplicate, delete and selection per track, with references, Undo, import, scenes and export",
-  "environment": "Kvant, pinned CI image, docker --network none, Qt offscreen platform",
+  "environment": "build host, pinned CI image, docker --network none, Qt offscreen platform",
   "gates": {
     "desktop": {
       "passed": 24,

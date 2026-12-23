@@ -5,7 +5,7 @@
     51
   ],
   "scope": "Automatable track level/pan parameters: identity, units, ranges, timing, interpolation, persistence",
-  "environment": "Kvant, pinned CI image, docker --network none",
+  "environment": "build host, pinned CI image, docker --network none",
   "gates": {
     "desktop": {
       "passed": 20,

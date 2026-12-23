@@ -6,7 +6,7 @@
     76
   ],
   "scope": "Device editing in the desktop; gain and transpose output oracles, persistence and live edits",
-  "environment": "Kvant, pinned CI image, docker --network none, Qt offscreen platform",
+  "environment": "build host, pinned CI image, docker --network none, Qt offscreen platform",
   "gates": {
     "desktop": {
       "passed": 24,

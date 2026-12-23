@@ -5,7 +5,7 @@
     34
   ],
   "scope": "Track pan, mute and solo with stereo desktop output, Undo, persistence and stereo export through the mixer",
-  "environment": "Kvant, pinned CI image (Qt 6.12.0, PipeWire 1.6.9), docker --network none",
+  "environment": "build host, pinned CI image (Qt 6.12.0, PipeWire 1.6.9), docker --network none",
   "gates": {
     "desktop": {
       "passed": 18,

@@ -5,7 +5,7 @@
     44
   ],
   "scope": "Capture pipeline: bounded callback handoff, worker-side WAV writes, overflow and write-failure policy",
-  "environment": "Kvant, pinned CI image, docker --network none",
+  "environment": "build host, pinned CI image, docker --network none",
   "gates": {
     "capture-tests": {
       "passed": 3,

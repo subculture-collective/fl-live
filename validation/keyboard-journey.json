@@ -5,7 +5,7 @@
     83
   ],
   "scope": "The musical workflow with the keyboard only, with visible focus, resulting state and output",
-  "environment": "Kvant, pinned CI image, docker --network none, Qt offscreen platform, software renderer, window 1060x1000",
+  "environment": "build host, pinned CI image, docker --network none, Qt offscreen platform, software renderer, window 1060x1000",
   "gates": {
     "desktop": {
       "passed": 24,
